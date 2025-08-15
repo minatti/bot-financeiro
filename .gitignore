@@ -1,0 +1,14 @@
+# Arquivos e pastas de ambiente virtual
+.venv/
+env/
+
+# Arquivos de cache e de compilação do Python
+__pycache__/
+*.pyc
+
+# Arquivos de sistema e de IDE
+.DS_Store
+.idea/
+
+# Arquivos de configurações sensíveis
+.env
